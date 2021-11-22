@@ -1,0 +1,2 @@
+# Chào anh em tôi newbie rất vui gặp anh em
+![](https://scontent.fsgn5-6.fna.fbcdn.net/v/t39.30808-6/258723010_118723327274935_4530887920023700592_n.jpg?_nc_cat=106&ccb=1-5&_nc_sid=09cbfe&_nc_ohc=TZc_6tUpwjoAX89Len3&tn=hW6CF8mOIrbXbWKb&_nc_ht=scontent.fsgn5-6.fna&oh=03d88ed7438aaae061fe70109de65939&oe=61A12FC0)
